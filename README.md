@@ -32,3 +32,8 @@ Jede Annotation nennt das Modell (`generator`), die Klasse (`tagging`) und die K
   [0326 Annotating an Image Layer](https://iiif.io/api/cookbook/recipe/0326-annotating-image-layer/)
 - Projekt PIA (Universität Basel, SGV): Objekterkennung als Web Annotations zu IIIF-Manifesten
   ([Raemy et al., arXiv 2312.11116](https://arxiv.org/abs/2312.11116))
+
+## Lizenz
+
+Manifeste, Annotationen und Tabellen: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (siehe `LICENSE`).
+Für die Bilder gelten die Angaben von e-rara.
