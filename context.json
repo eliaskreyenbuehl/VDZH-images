@@ -1,0 +1,22 @@
+{
+ "@context": {
+  "vdzh": "https://eliaskreyenbuehl.github.io/VDZH-images/ns#",
+  "xsd": "http://www.w3.org/2001/XMLSchema#",
+  "konfidenz": {
+   "@id": "vdzh:konfidenz",
+   "@type": "xsd:decimal"
+  },
+  "klasse_id": {
+   "@id": "vdzh:klasse_id",
+   "@type": "xsd:integer"
+  },
+  "eingabegroesse": {
+   "@id": "vdzh:eingabegroesse",
+   "@type": "xsd:integer"
+  },
+  "maskenflaeche_px": {
+   "@id": "vdzh:maskenflaeche_px",
+   "@type": "xsd:integer"
+  }
+ }
+}

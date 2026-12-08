@@ -1,0 +1,3080 @@
+{
+ "@context": [
+  "https://eliaskreyenbuehl.github.io/VDZH-images/context.json",
+  "http://iiif.io/api/presentation/3/context.json"
+ ],
+ "id": "https://eliaskreyenbuehl.github.io/VDZH-images/manifests/ts-AW-1.json",
+ "type": "Manifest",
+ "label": {
+  "de": [
+   "AW 1: Icones animalium quadrupedum viviparorum et oviparorum, quae in Historia animalium Conradi Gesneri describuntur"
+  ]
+ },
+ "summary": {
+  "de": [
+   "Alternatives Manifest mit maschinell erkannten Bildregionen (ungeprüft). Bilder und Canvases stammen aus dem Originalmanifest von e-rara."
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "de": [
+     "Signatur"
+    ]
+   },
+   "value": {
+    "none": [
+     "AW 1"
+    ]
+   }
+  },
+  {
+   "label": {
+    "de": [
+     "MMS-ID"
+    ]
+   },
+   "value": {
+    "none": [
+     "990037701410205508"
+    ]
+   }
+  },
+  {
+   "label": {
+    "de": [
+     "Jahr"
+    ]
+   },
+   "value": {
+    "none": [
+     "1553"
+    ]
+   }
+  },
+  {
+   "label": {
+    "de": [
+     "Offizin"
+    ]
+   },
+   "value": {
+    "none": [
+     "Froschauer d. Ä."
+    ]
+   }
+  },
+  {
+   "label": {
+    "de": [
+     "Druckvermerk"
+    ]
+   },
+   "value": {
+    "none": [
+     "Excvdebat C. Froschovervs"
+    ]
+   }
+  },
+  {
+   "label": {
+    "de": [
+     "Bildangabe Katalog"
+    ]
+   },
+   "value": {
+    "none": [
+     "Druckermarke; Illustration allg."
+    ]
+   }
+  },
+  {
+   "label": {
+    "de": [
+     "Originalmanifest"
+    ]
+   },
+   "value": {
+    "none": [
+     "https://www.e-rara.ch/i3f/v20/1244775/manifest"
+    ]
+   }
+  },
+  {
+   "label": {
+    "de": [
+     "Erkennung"
+    ]
+   },
+   "value": {
+    "none": [
+     "Britannica Illustration Detector Seg v2 (RF-DETR Seg small): 1 Funde"
+    ]
+   }
+  },
+  {
+   "label": {
+    "de": [
+     "Stand"
+    ]
+   },
+   "value": {
+    "none": [
+     "2026-12-08"
+    ]
+   }
+  }
+ ],
+ "seeAlso": [
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/manifest",
+   "type": "Dataset",
+   "format": "application/ld+json",
+   "profile": "http://iiif.io/api/presentation/2/context.json",
+   "label": {
+    "de": [
+     "Originalmanifest e-rara"
+    ]
+   }
+  }
+ ],
+ "homepage": [
+  {
+   "id": "http://dx.doi.org/10.3931/e-rara-3948",
+   "type": "Text",
+   "format": "text/html",
+   "label": {
+    "de": [
+     "Digitalisat e-rara"
+    ]
+   }
+  },
+  {
+   "id": "https://uzb.swisscovery.ch/discovery/fulldisplay?docid=alma990037701410205508&vid=41SLSP_UZB:UZB",
+   "type": "Text",
+   "format": "text/html",
+   "label": {
+    "de": [
+     "Katalogaufnahme swisscovery"
+    ]
+   }
+  }
+ ],
+ "provider": [
+  {
+   "id": "https://www.zb.uzh.ch",
+   "type": "Agent",
+   "label": {
+    "de": [
+     "Zentralbibliothek Zürich"
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244777",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "1"
+    ]
+   },
+   "width": 3109,
+   "height": 4510,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244777/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244777/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244777/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3109,
+        "height": 4510,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244777",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244777"
+      }
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0001.json",
+     "type": "AnnotationPage"
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244778",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "2"
+    ]
+   },
+   "width": 3047,
+   "height": 4465,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244778/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244778/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244778/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4465,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244778",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244778"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244779",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "3"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244779/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244779/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244779/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244779",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244779"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244780",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "4"
+    ]
+   },
+   "width": 3047,
+   "height": 4465,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244780/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244780/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244780/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4465,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244780",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244780"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244781",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "5"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244781/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244781/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244781/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244781",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244781"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244782",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "6"
+    ]
+   },
+   "width": 3047,
+   "height": 4465,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244782/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244782/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244782/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4465,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244782",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244782"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244783",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "7"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244783/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244783/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244783/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244783",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244783"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244784",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "8"
+    ]
+   },
+   "width": 3047,
+   "height": 4465,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244784/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244784/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244784/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4465,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244784",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244784"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244785",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "9"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244785/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244785/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244785/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244785",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244785"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244786",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "10"
+    ]
+   },
+   "width": 3047,
+   "height": 4464,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244786/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244786/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244786/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4464,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244786",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244786"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244787",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "11"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244787/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244787/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244787/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244787",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244787"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244788",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "12"
+    ]
+   },
+   "width": 3047,
+   "height": 4464,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244788/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244788/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244788/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4464,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244788",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244788"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244789",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "13"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244789/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244789/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244789/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244789",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244789"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244790",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "14"
+    ]
+   },
+   "width": 3047,
+   "height": 4464,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244790/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244790/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244790/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4464,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244790",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244790"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244791",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "15"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244791/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244791/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244791/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244791",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244791"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244792",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "16"
+    ]
+   },
+   "width": 3047,
+   "height": 4464,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244792/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244792/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244792/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4464,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244792",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244792"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244793",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "17"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244793/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244793/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244793/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244793",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244793"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244795",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "18"
+    ]
+   },
+   "width": 3047,
+   "height": 4464,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244795/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244795/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244795/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4464,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244795",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244795"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244796",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "19"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244796/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244796/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244796/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244796",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244796"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244797",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "20"
+    ]
+   },
+   "width": 3047,
+   "height": 4464,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244797/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244797/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244797/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4464,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244797",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244797"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244798",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "21"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244798/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244798/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244798/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244798",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244798"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244799",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "22"
+    ]
+   },
+   "width": 3047,
+   "height": 4464,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244799/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244799/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244799/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4464,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244799",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244799"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244800",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "23"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244800/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244800/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244800/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244800",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244800"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244801",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "24"
+    ]
+   },
+   "width": 3047,
+   "height": 4465,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244801/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244801/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244801/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4465,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244801",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244801"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244802",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "25"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244802/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244802/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244802/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244802",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244802"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244803",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "26"
+    ]
+   },
+   "width": 3047,
+   "height": 4465,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244803/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244803/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244803/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4465,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244803",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244803"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244804",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "27"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244804/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244804/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244804/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244804",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244804"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244805",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "28"
+    ]
+   },
+   "width": 3047,
+   "height": 4464,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244805/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244805/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244805/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4464,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244805",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244805"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244806",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "29"
+    ]
+   },
+   "width": 3052,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244806/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244806/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244806/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3052,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244806",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244806"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244807",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "30"
+    ]
+   },
+   "width": 3047,
+   "height": 4464,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244807/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244807/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244807/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4464,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244807",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244807"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244808",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "31"
+    ]
+   },
+   "width": 3052,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244808/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244808/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244808/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3052,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244808",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244808"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244809",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "32"
+    ]
+   },
+   "width": 3047,
+   "height": 4464,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244809/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244809/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244809/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4464,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244809",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244809"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244810",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "33"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244810/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244810/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244810/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244810",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244810"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244811",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "34"
+    ]
+   },
+   "width": 3047,
+   "height": 4464,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244811/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244811/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244811/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4464,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244811",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244811"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244812",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "35"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244812/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244812/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244812/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244812",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244812"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244813",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "36"
+    ]
+   },
+   "width": 3047,
+   "height": 4464,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244813/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244813/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244813/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4464,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244813",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244813"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244814",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "37"
+    ]
+   },
+   "width": 3051,
+   "height": 4464,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244814/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244814/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244814/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4464,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244814",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244814"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244815",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "38"
+    ]
+   },
+   "width": 3048,
+   "height": 4465,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244815/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244815/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244815/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3048,
+        "height": 4465,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244815",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244815"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244816",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "39"
+    ]
+   },
+   "width": 3051,
+   "height": 4464,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244816/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244816/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244816/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4464,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244816",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244816"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244817",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "40"
+    ]
+   },
+   "width": 3048,
+   "height": 4465,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244817/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244817/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244817/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3048,
+        "height": 4465,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244817",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244817"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244818",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "41"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244818/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244818/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244818/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244818",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244818"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244819",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "42"
+    ]
+   },
+   "width": 3048,
+   "height": 4465,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244819/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244819/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244819/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3048,
+        "height": 4465,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244819",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244819"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244820",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "43"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244820/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244820/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244820/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244820",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244820"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244821",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "44"
+    ]
+   },
+   "width": 3047,
+   "height": 4464,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244821/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244821/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244821/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4464,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244821",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244821"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244822",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "45"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244822/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244822/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244822/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244822",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244822"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244823",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "46"
+    ]
+   },
+   "width": 3047,
+   "height": 4464,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244823/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244823/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244823/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4464,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244823",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244823"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244824",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "47"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244824/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244824/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244824/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244824",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244824"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244825",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "48"
+    ]
+   },
+   "width": 3047,
+   "height": 4465,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244825/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244825/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244825/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4465,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244825",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244825"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244826",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "49"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244826/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244826/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244826/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244826",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244826"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244827",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "50"
+    ]
+   },
+   "width": 3047,
+   "height": 4465,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244827/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244827/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244827/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4465,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244827",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244827"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244828",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "51"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244828/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244828/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244828/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244828",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244828"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244829",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "52"
+    ]
+   },
+   "width": 3047,
+   "height": 4465,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244829/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244829/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244829/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4465,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244829",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244829"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244830",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "53"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244830/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244830/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244830/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244830",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244830"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244831",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "54"
+    ]
+   },
+   "width": 3047,
+   "height": 4465,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244831/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244831/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244831/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4465,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244831",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244831"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244832",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "55"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244832/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244832/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244832/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244832",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244832"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244833",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "56"
+    ]
+   },
+   "width": 3047,
+   "height": 4465,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244833/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244833/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244833/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4465,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244833",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244833"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244834",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "57"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244834/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244834/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244834/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244834",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244834"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244835",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "58"
+    ]
+   },
+   "width": 3047,
+   "height": 4465,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244835/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244835/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244835/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4465,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244835",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244835"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244836",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "59"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244836/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244836/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244836/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244836",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244836"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244837",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "60"
+    ]
+   },
+   "width": 3047,
+   "height": 4465,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244837/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244837/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244837/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4465,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244837",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244837"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244838",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "61"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244838/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244838/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244838/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244838",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244838"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244839",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "62"
+    ]
+   },
+   "width": 3047,
+   "height": 4465,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244839/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244839/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244839/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4465,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244839",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244839"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244840",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "63"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244840/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244840/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244840/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244840",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244840"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244841",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "64"
+    ]
+   },
+   "width": 3047,
+   "height": 4465,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244841/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244841/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244841/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4465,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244841",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244841"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244842",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "65"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244842/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244842/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244842/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244842",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244842"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244843",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "66"
+    ]
+   },
+   "width": 3048,
+   "height": 4464,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244843/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244843/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244843/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3048,
+        "height": 4464,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244843",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244843"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244844",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "67"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244844/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244844/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244844/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244844",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244844"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244845",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "68"
+    ]
+   },
+   "width": 3047,
+   "height": 4464,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244845/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244845/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244845/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4464,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244845",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244845"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244846",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "69"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244846/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244846/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244846/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244846",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244846"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244847",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "70"
+    ]
+   },
+   "width": 3047,
+   "height": 4464,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244847/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244847/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244847/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4464,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244847",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244847"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244848",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "71"
+    ]
+   },
+   "width": 3051,
+   "height": 4463,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244848/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244848/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244848/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3051,
+        "height": 4463,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244848",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244848"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244849",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "72"
+    ]
+   },
+   "width": 3047,
+   "height": 4464,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244849/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244849/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244849/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3047,
+        "height": 4464,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244849",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244849"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244851",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "74"
+    ]
+   },
+   "width": 3106,
+   "height": 4500,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244851/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244851/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244851/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 3106,
+        "height": 4500,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244851",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244851"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244852",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "75"
+    ]
+   },
+   "width": 630,
+   "height": 4500,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244852/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244852/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/1244852/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 630,
+        "height": 4500,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/1244852",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244852"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "requiredStatement": {
+  "label": {
+   "de": [
+    "Nachweis"
+   ]
+  },
+  "value": {
+   "none": [
+    "e-rara, the platform for digitized rare books from Swiss institutions"
+   ]
+  }
+ }
+}
