@@ -1,0 +1,536 @@
+{
+ "@context": [
+  "https://eliaskreyenbuehl.github.io/VDZH-images/context.json",
+  "http://iiif.io/api/presentation/3/context.json"
+ ],
+ "id": "https://eliaskreyenbuehl.github.io/VDZH-images/manifests/p-Ms-S-148-28-Dr-1b.json",
+ "type": "Manifest",
+ "label": {
+  "de": [
+   "Ms S 148,28 (Dr 1b): Gratulatio ad clarissimum virum, Dn. Ioan. Rodolphum Ronium, patricium et senatorem Tigurinum, liberae VII. pagorum Helveticorum provinciae (quae regio olim comitatus rore fuit appellata) praefecturam"
+  ]
+ },
+ "summary": {
+  "de": [
+   "Alternatives Manifest mit maschinell erkannten Bildregionen (ungeprüft). Bilder und Canvases stammen aus dem Originalmanifest von e-rara."
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "de": [
+     "Signatur"
+    ]
+   },
+   "value": {
+    "none": [
+     "Ms S 148,28 (Dr 1b)"
+    ]
+   }
+  },
+  {
+   "label": {
+    "de": [
+     "MMS-ID"
+    ]
+   },
+   "value": {
+    "none": [
+     "990057041710205508"
+    ]
+   }
+  },
+  {
+   "label": {
+    "de": [
+     "Jahr"
+    ]
+   },
+   "value": {
+    "none": [
+     "1591"
+    ]
+   }
+  },
+  {
+   "label": {
+    "de": [
+     "Offizin"
+    ]
+   },
+   "value": {
+    "none": [
+     "Wolf"
+    ]
+   }
+  },
+  {
+   "label": {
+    "de": [
+     "Druckvermerk"
+    ]
+   },
+   "value": {
+    "none": [
+     "In Officina Ioannis Vvolphii"
+    ]
+   }
+  },
+  {
+   "label": {
+    "de": [
+     "Bildangabe Katalog"
+    ]
+   },
+   "value": {
+    "none": [
+     "Illustration allg."
+    ]
+   }
+  },
+  {
+   "label": {
+    "de": [
+     "Originalmanifest"
+    ]
+   },
+   "value": {
+    "none": [
+     "https://www.e-rara.ch/i3f/v20/3512724/manifest"
+    ]
+   }
+  },
+  {
+   "label": {
+    "de": [
+     "Erkennung"
+    ]
+   },
+   "value": {
+    "none": [
+     "HORAE YOLO12l (Training A): 2 Funde; HORAE YOLO12l (A, feinjustiert auf B): 1 Funde; SegmOnto Capricciosa X (YOLO): 19 Funde; Britannica Illustration Detector Seg v2 (RF-DETR Seg small): 6 Funde"
+    ]
+   }
+  },
+  {
+   "label": {
+    "de": [
+     "Stand"
+    ]
+   },
+   "value": {
+    "none": [
+     "2026-12-09"
+    ]
+   }
+  }
+ ],
+ "seeAlso": [
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/3512724/manifest",
+   "type": "Dataset",
+   "format": "application/ld+json",
+   "profile": "http://iiif.io/api/presentation/2/context.json",
+   "label": {
+    "de": [
+     "Originalmanifest e-rara"
+    ]
+   }
+  }
+ ],
+ "homepage": [
+  {
+   "id": "http://dx.doi.org/10.3931/e-rara-11537",
+   "type": "Text",
+   "format": "text/html",
+   "label": {
+    "de": [
+     "Digitalisat e-rara"
+    ]
+   }
+  },
+  {
+   "id": "https://uzb.swisscovery.ch/discovery/fulldisplay?docid=alma990057041710205508&vid=41SLSP_UZB:UZB",
+   "type": "Text",
+   "format": "text/html",
+   "label": {
+    "de": [
+     "Katalogaufnahme swisscovery"
+    ]
+   }
+  }
+ ],
+ "provider": [
+  {
+   "id": "https://www.zb.uzh.ch",
+   "type": "Agent",
+   "label": {
+    "de": [
+     "Zentralbibliothek Zürich"
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512727",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "[1]"
+    ]
+   },
+   "width": 2409,
+   "height": 3181,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512727/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512727/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/3512727/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2409,
+        "height": 3181,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/3512727",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512727"
+      }
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-Ms-S-148-28-Dr-1b/0001.json",
+     "type": "AnnotationPage"
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512728",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "[2]"
+    ]
+   },
+   "width": 2409,
+   "height": 3181,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512728/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512728/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/3512728/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2409,
+        "height": 3181,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/3512728",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512728"
+      }
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-Ms-S-148-28-Dr-1b/0002.json",
+     "type": "AnnotationPage"
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512729",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "[3]"
+    ]
+   },
+   "width": 2409,
+   "height": 3181,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512729/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512729/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/3512729/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2409,
+        "height": 3181,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/3512729",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512729"
+      }
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-Ms-S-148-28-Dr-1b/0003.json",
+     "type": "AnnotationPage"
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512730",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "[4]"
+    ]
+   },
+   "width": 2410,
+   "height": 3182,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512730/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512730/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/3512730/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2410,
+        "height": 3182,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/3512730",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512730"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512731",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "[5]"
+    ]
+   },
+   "width": 2409,
+   "height": 3181,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512731/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512731/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/3512731/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2409,
+        "height": 3181,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/3512731",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512731"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512732",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "[6]"
+    ]
+   },
+   "width": 2409,
+   "height": 3181,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512732/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512732/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/3512732/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2409,
+        "height": 3181,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/3512732",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512732"
+      }
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-Ms-S-148-28-Dr-1b/0006.json",
+     "type": "AnnotationPage"
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512733",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "[7]"
+    ]
+   },
+   "width": 2409,
+   "height": 3181,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512733/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512733/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/3512733/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2409,
+        "height": 3181,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/3512733",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512733"
+      }
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-Ms-S-148-28-Dr-1b/0007.json",
+     "type": "AnnotationPage"
+    }
+   ]
+  },
+  {
+   "id": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512734",
+   "type": "Canvas",
+   "label": {
+    "none": [
+     "[8]"
+    ]
+   },
+   "width": 2409,
+   "height": 3181,
+   "items": [
+    {
+     "id": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512734/seite",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512734/bild",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://www.e-rara.ch/i3f/v20/3512734/full/max/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 2409,
+        "height": 3181,
+        "service": [
+         {
+          "id": "https://www.e-rara.ch/i3f/v20/3512734",
+          "type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+         }
+        ]
+       },
+       "target": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512734"
+      }
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-Ms-S-148-28-Dr-1b/0008.json",
+     "type": "AnnotationPage"
+    }
+   ]
+  }
+ ],
+ "requiredStatement": {
+  "label": {
+   "de": [
+    "Nachweis"
+   ]
+  },
+  "value": {
+   "none": [
+    "e-rara, the platform for digitized rare books from Swiss institutions"
+   ]
+  }
+ }
+}

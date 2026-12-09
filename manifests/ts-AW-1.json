@@ -108,7 +108,7 @@
    },
    "value": {
     "none": [
-     "Britannica Illustration Detector Seg v2 (RF-DETR Seg small): 1 Funde"
+     "HORAE YOLO12l (Training A): 37 Funde; HORAE YOLO12l (A, feinjustiert auf B): 2 Funde; SegmOnto Capricciosa X (YOLO): 329 Funde; Britannica Illustration Detector Seg v2 (RF-DETR Seg small): 118 Funde"
     ]
    }
   },
@@ -120,7 +120,7 @@
    },
    "value": {
     "none": [
-     "2026-12-08"
+     "2026-12-09"
     ]
    }
   }
@@ -371,6 +371,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0005.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -409,6 +415,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244782"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0006.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -449,6 +461,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0007.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -487,6 +505,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244784"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0008.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -527,6 +551,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0009.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -565,6 +595,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244786"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0010.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -605,6 +641,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0011.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -643,6 +685,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244788"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0012.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -683,6 +731,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0013.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -721,6 +775,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244790"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0014.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -761,6 +821,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0015.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -799,6 +865,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244792"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0016.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -839,6 +911,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0017.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -877,6 +955,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244795"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0018.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -917,6 +1001,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0019.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -955,6 +1045,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244797"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0020.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -995,6 +1091,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0021.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -1033,6 +1135,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244799"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0022.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -1073,6 +1181,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0023.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -1111,6 +1225,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244801"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0024.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -1151,6 +1271,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0025.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -1189,6 +1315,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244803"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0026.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -1229,6 +1361,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0027.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -1267,6 +1405,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244805"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0028.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -1307,6 +1451,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0029.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -1345,6 +1495,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244807"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0030.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -1385,6 +1541,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0031.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -1423,6 +1585,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244809"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0032.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -1463,6 +1631,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0033.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -1501,6 +1675,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244811"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0034.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -1541,6 +1721,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0035.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -1579,6 +1765,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244813"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0036.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -1619,6 +1811,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0037.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -1657,6 +1855,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244815"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0038.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -1697,6 +1901,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0039.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -1735,6 +1945,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244817"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0040.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -1775,6 +1991,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0041.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -1813,6 +2035,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244819"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0042.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -1853,6 +2081,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0043.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -1891,6 +2125,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244821"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0044.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -1931,6 +2171,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0045.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -1969,6 +2215,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244823"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0046.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -2009,6 +2261,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0047.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -2047,6 +2305,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244825"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0048.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -2087,6 +2351,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0049.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -2125,6 +2395,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244827"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0050.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -2165,6 +2441,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0051.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -2203,6 +2485,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244829"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0052.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -2243,6 +2531,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0053.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -2281,6 +2575,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244831"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0054.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -2321,6 +2621,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0055.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -2359,6 +2665,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244833"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0056.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -2399,6 +2711,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0057.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -2437,6 +2755,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244835"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0058.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -2477,6 +2801,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0059.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -2515,6 +2845,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244837"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0060.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -2555,6 +2891,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0061.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -2593,6 +2935,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244839"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0062.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -2633,6 +2981,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0063.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -2671,6 +3025,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244841"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0064.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -2711,6 +3071,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0065.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -2749,6 +3115,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244843"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0066.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -2789,6 +3161,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0067.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -2827,6 +3205,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244845"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0068.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -2945,6 +3329,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0071.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -3023,6 +3413,12 @@
       }
      ]
     }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0073.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -3061,6 +3457,12 @@
        "target": "https://www.e-rara.ch/i3f/v20/1244775/canvas/1244852"
       }
      ]
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-1/0074.json",
+     "type": "AnnotationPage"
     }
    ]
   }
