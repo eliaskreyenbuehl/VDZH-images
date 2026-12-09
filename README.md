@@ -23,6 +23,8 @@ Die Bilder selbst liegen nicht hier. Sie kommen über IIIF direkt von e-rara.
 | SegmOnto Capricciosa X (YOLO) | Objekterkennung, Seitenlayout | Rahmen, Klasse, Konfidenz |
 | Britannica Illustration Detector Seg v2 (RF-DETR) | Instanzsegmentierung | Rahmen, Maske als Polygon, Konfidenz |
 
+| Historical Illustration Detector (MobileNetV2) | Seitenklassifikator | p(illustriert) je Seite; Annotation auf die ganze Seite ab 0,3, Wert jeder Seite in den Canvas-Metadaten |
+
 Jede Annotation nennt das Modell (`generator`), die Klasse (`tagging`) und die Konfidenz.
 
 ## Vorbilder

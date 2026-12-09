@@ -108,7 +108,7 @@
    },
    "value": {
     "none": [
-     "HORAE YOLO12l (Training A): 16 Funde; HORAE YOLO12l (A, feinjustiert auf B): 4 Funde; SegmOnto Capricciosa X (YOLO): 227 Funde; Britannica Illustration Detector Seg v2 (RF-DETR Seg small): 31 Funde"
+     "HORAE YOLO12l (Training A): 16 Funde; HORAE YOLO12l (A, feinjustiert auf B): 4 Funde; SegmOnto Capricciosa X (YOLO): 227 Funde; Britannica Illustration Detector Seg v2 (RF-DETR Seg small): 31 Funde; Historical Illustration Detector (MobileNetV2, Seitenklassifikator): 8 Seiten ab p 0.3"
     ]
    }
   },
@@ -210,6 +210,20 @@
      ]
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.089"
+      ]
+     }
+    }
+   ],
    "annotations": [
     {
      "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-789/0001.json",
@@ -253,6 +267,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173582"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.083"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -299,6 +327,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.075"
+      ]
+     }
+    }
    ]
   },
   {
@@ -337,6 +379,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173584"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.119"
+      ]
+     }
     }
    ]
   },
@@ -377,6 +433,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.072"
+      ]
+     }
+    }
    ]
   },
   {
@@ -416,6 +486,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.073"
+      ]
+     }
+    }
    ]
   },
   {
@@ -454,6 +538,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173587"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.778"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -501,6 +599,20 @@
      ]
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.167"
+      ]
+     }
+    }
+   ],
    "annotations": [
     {
      "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-789/0008.json",
@@ -544,6 +656,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173589"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.222"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -590,6 +716,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.166"
+      ]
+     }
+    }
    ]
   },
   {
@@ -628,6 +768,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173591"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.067"
+      ]
+     }
     }
    ]
   },
@@ -668,6 +822,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.234"
+      ]
+     }
+    }
    ]
   },
   {
@@ -706,6 +874,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173593"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.102"
+      ]
+     }
     }
    ]
   },
@@ -746,6 +928,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.132"
+      ]
+     }
+    }
    ]
   },
   {
@@ -784,6 +980,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173595"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.139"
+      ]
+     }
     }
    ]
   },
@@ -824,6 +1034,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.139"
+      ]
+     }
+    }
    ]
   },
   {
@@ -862,6 +1086,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173597"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.214"
+      ]
+     }
     }
    ]
   },
@@ -902,6 +1140,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.187"
+      ]
+     }
+    }
    ]
   },
   {
@@ -941,6 +1193,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.090"
+      ]
+     }
+    }
    ]
   },
   {
@@ -979,6 +1245,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173600"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.368"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -1025,6 +1305,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.127"
+      ]
+     }
+    }
    ]
   },
   {
@@ -1063,6 +1357,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173602"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.154"
+      ]
+     }
     }
    ]
   },
@@ -1103,6 +1411,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.118"
+      ]
+     }
+    }
    ]
   },
   {
@@ -1141,6 +1463,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173604"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.159"
+      ]
+     }
     }
    ]
   },
@@ -1181,6 +1517,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.139"
+      ]
+     }
+    }
    ]
   },
   {
@@ -1219,6 +1569,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173606"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.173"
+      ]
+     }
     }
    ]
   },
@@ -1259,6 +1623,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.186"
+      ]
+     }
+    }
    ]
   },
   {
@@ -1297,6 +1675,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173608"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.170"
+      ]
+     }
     }
    ]
   },
@@ -1337,6 +1729,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.111"
+      ]
+     }
+    }
    ]
   },
   {
@@ -1375,6 +1781,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173610"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.148"
+      ]
+     }
     }
    ]
   },
@@ -1415,6 +1835,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.145"
+      ]
+     }
+    }
    ]
   },
   {
@@ -1453,6 +1887,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173612"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.216"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -1499,6 +1947,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.104"
+      ]
+     }
+    }
    ]
   },
   {
@@ -1537,6 +1999,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173614"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.172"
+      ]
+     }
     }
    ]
   },
@@ -1577,6 +2053,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.132"
+      ]
+     }
+    }
    ]
   },
   {
@@ -1615,6 +2105,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173616"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.143"
+      ]
+     }
     }
    ]
   },
@@ -1655,6 +2159,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.089"
+      ]
+     }
+    }
    ]
   },
   {
@@ -1693,6 +2211,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173618"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.163"
+      ]
+     }
     }
    ]
   },
@@ -1733,6 +2265,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.120"
+      ]
+     }
+    }
    ]
   },
   {
@@ -1771,6 +2317,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173620"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.185"
+      ]
+     }
     }
    ]
   },
@@ -1811,6 +2371,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.150"
+      ]
+     }
+    }
    ]
   },
   {
@@ -1849,6 +2423,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173622"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.212"
+      ]
+     }
     }
    ]
   },
@@ -1889,6 +2477,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.094"
+      ]
+     }
+    }
    ]
   },
   {
@@ -1927,6 +2529,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173624"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.168"
+      ]
+     }
     }
    ]
   },
@@ -1967,6 +2583,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.161"
+      ]
+     }
+    }
    ]
   },
   {
@@ -2005,6 +2635,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173626"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.170"
+      ]
+     }
     }
    ]
   },
@@ -2045,6 +2689,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.139"
+      ]
+     }
+    }
    ]
   },
   {
@@ -2083,6 +2741,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173628"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.200"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -2129,6 +2801,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.117"
+      ]
+     }
+    }
    ]
   },
   {
@@ -2167,6 +2853,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173630"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.201"
+      ]
+     }
     }
    ]
   },
@@ -2207,6 +2907,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.108"
+      ]
+     }
+    }
    ]
   },
   {
@@ -2245,6 +2959,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173632"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.145"
+      ]
+     }
     }
    ]
   },
@@ -2285,6 +3013,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.102"
+      ]
+     }
+    }
    ]
   },
   {
@@ -2323,6 +3065,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173634"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.143"
+      ]
+     }
     }
    ]
   },
@@ -2363,6 +3119,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.141"
+      ]
+     }
+    }
    ]
   },
   {
@@ -2401,6 +3171,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173636"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.141"
+      ]
+     }
     }
    ]
   },
@@ -2441,6 +3225,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.177"
+      ]
+     }
+    }
    ]
   },
   {
@@ -2479,6 +3277,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173638"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.207"
+      ]
+     }
     }
    ]
   },
@@ -2519,6 +3331,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.097"
+      ]
+     }
+    }
    ]
   },
   {
@@ -2557,6 +3383,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173640"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.168"
+      ]
+     }
     }
    ]
   },
@@ -2597,6 +3437,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.127"
+      ]
+     }
+    }
    ]
   },
   {
@@ -2635,6 +3489,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173642"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.182"
+      ]
+     }
     }
    ]
   },
@@ -2675,6 +3543,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.124"
+      ]
+     }
+    }
    ]
   },
   {
@@ -2713,6 +3595,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173644"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.184"
+      ]
+     }
     }
    ]
   },
@@ -2753,6 +3649,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.124"
+      ]
+     }
+    }
    ]
   },
   {
@@ -2791,6 +3701,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173646"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.136"
+      ]
+     }
     }
    ]
   },
@@ -2831,6 +3755,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.082"
+      ]
+     }
+    }
    ]
   },
   {
@@ -2869,6 +3807,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173648"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.087"
+      ]
+     }
     }
    ]
   },
@@ -2909,6 +3861,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.093"
+      ]
+     }
+    }
    ]
   },
   {
@@ -2948,6 +3914,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.104"
+      ]
+     }
+    }
    ]
   },
   {
@@ -2986,6 +3966,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173651"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.640"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -3033,6 +4027,20 @@
      ]
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.841"
+      ]
+     }
+    }
+   ],
    "annotations": [
     {
      "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-789/0072.json",
@@ -3076,6 +4084,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173653"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.460"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -3123,6 +4145,20 @@
      ]
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.483"
+      ]
+     }
+    }
+   ],
    "annotations": [
     {
      "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-789/0074.json",
@@ -3166,6 +4202,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173655"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.548"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -3213,6 +4263,20 @@
      ]
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.276"
+      ]
+     }
+    }
+   ],
    "annotations": [
     {
      "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-789/0076.json",
@@ -3256,6 +4320,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173657"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.208"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -3303,6 +4381,20 @@
      ]
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.149"
+      ]
+     }
+    }
+   ],
    "annotations": [
     {
      "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-789/0078.json",
@@ -3346,6 +4438,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173659"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.162"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -3393,6 +4499,20 @@
      ]
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.570"
+      ]
+     }
+    }
+   ],
    "annotations": [
     {
      "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-789/0080.json",
@@ -3436,6 +4556,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173661"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.258"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -3483,6 +4617,20 @@
      ]
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.227"
+      ]
+     }
+    }
+   ],
    "annotations": [
     {
      "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-789/0082.json",
@@ -3526,6 +4674,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173663"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.166"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -3573,6 +4735,20 @@
      ]
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.208"
+      ]
+     }
+    }
+   ],
    "annotations": [
     {
      "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-789/0084.json",
@@ -3616,6 +4792,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173665"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.236"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -3663,6 +4853,20 @@
      ]
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.247"
+      ]
+     }
+    }
+   ],
    "annotations": [
     {
      "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/ts-AW-789/0086.json",
@@ -3707,6 +4911,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.094"
+      ]
+     }
+    }
    ]
   },
   {
@@ -3745,6 +4963,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173668"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.091"
+      ]
+     }
     }
    ]
   },
@@ -3785,6 +5017,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.095"
+      ]
+     }
+    }
    ]
   },
   {
@@ -3823,6 +5069,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173670"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.070"
+      ]
+     }
     }
    ]
   },
@@ -3863,6 +5123,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.065"
+      ]
+     }
+    }
    ]
   },
   {
@@ -3901,6 +5175,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173672"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.073"
+      ]
+     }
     }
    ]
   },
@@ -3941,6 +5229,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.066"
+      ]
+     }
+    }
    ]
   },
   {
@@ -3980,6 +5282,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.080"
+      ]
+     }
+    }
    ]
   },
   {
@@ -4018,6 +5334,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/173579/canvas/173675"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.105"
+      ]
+     }
     }
    ]
   }

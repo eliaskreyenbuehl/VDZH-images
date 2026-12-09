@@ -108,7 +108,7 @@
    },
    "value": {
     "none": [
-     "HORAE YOLO12l (Training A): 6 Funde; HORAE YOLO12l (A, feinjustiert auf B): 15 Funde; SegmOnto Capricciosa X (YOLO): 204 Funde; Britannica Illustration Detector Seg v2 (RF-DETR Seg small): 6 Funde"
+     "HORAE YOLO12l (Training A): 6 Funde; HORAE YOLO12l (A, feinjustiert auf B): 15 Funde; SegmOnto Capricciosa X (YOLO): 204 Funde; Britannica Illustration Detector Seg v2 (RF-DETR Seg small): 6 Funde; Historical Illustration Detector (MobileNetV2, Seitenklassifikator): 52 Seiten ab p 0.3"
     ]
    }
   },
@@ -210,6 +210,20 @@
      ]
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.998"
+      ]
+     }
+    }
+   ],
    "annotations": [
     {
      "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0001.json",
@@ -253,6 +267,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987271"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.971"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -299,6 +327,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.189"
+      ]
+     }
+    }
    ]
   },
   {
@@ -337,6 +379,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987273"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.223"
+      ]
+     }
     }
    ]
   },
@@ -377,6 +433,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.106"
+      ]
+     }
+    }
    ]
   },
   {
@@ -415,6 +485,26 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987275"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.322"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0006.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -455,6 +545,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.147"
+      ]
+     }
+    }
    ]
   },
   {
@@ -494,6 +598,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.431"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0008.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -532,6 +656,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987278"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.808"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -578,6 +716,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.357"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0010.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -616,6 +774,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987280"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.192"
+      ]
+     }
     }
    ]
   },
@@ -656,6 +828,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.140"
+      ]
+     }
+    }
    ]
   },
   {
@@ -694,6 +880,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987282"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.228"
+      ]
+     }
     }
    ]
   },
@@ -734,6 +934,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.134"
+      ]
+     }
+    }
    ]
   },
   {
@@ -772,6 +986,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987284"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.148"
+      ]
+     }
     }
    ]
   },
@@ -812,6 +1040,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.266"
+      ]
+     }
+    }
    ]
   },
   {
@@ -850,6 +1092,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987286"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.136"
+      ]
+     }
     }
    ]
   },
@@ -890,6 +1146,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.324"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0018.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -928,6 +1204,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987288"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.196"
+      ]
+     }
     }
    ]
   },
@@ -968,6 +1258,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.296"
+      ]
+     }
+    }
    ]
   },
   {
@@ -1006,6 +1310,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987290"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.141"
+      ]
+     }
     }
    ]
   },
@@ -1046,6 +1364,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.166"
+      ]
+     }
+    }
    ]
   },
   {
@@ -1084,6 +1416,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987292"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.211"
+      ]
+     }
     }
    ]
   },
@@ -1124,6 +1470,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.495"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0024.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -1162,6 +1528,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987294"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.089"
+      ]
+     }
     }
    ]
   },
@@ -1202,6 +1582,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.233"
+      ]
+     }
+    }
    ]
   },
   {
@@ -1240,6 +1634,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987296"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.197"
+      ]
+     }
     }
    ]
   },
@@ -1280,6 +1688,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.305"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0028.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -1318,6 +1746,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987298"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.142"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -1364,6 +1806,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.299"
+      ]
+     }
+    }
    ]
   },
   {
@@ -1402,6 +1858,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987300"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.267"
+      ]
+     }
     }
    ]
   },
@@ -1442,6 +1912,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.471"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0032.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -1480,6 +1970,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987302"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.243"
+      ]
+     }
     }
    ]
   },
@@ -1520,6 +2024,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.133"
+      ]
+     }
+    }
    ]
   },
   {
@@ -1558,6 +2076,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987304"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.274"
+      ]
+     }
     }
    ]
   },
@@ -1598,6 +2130,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.435"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0036.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -1636,6 +2188,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987306"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.289"
+      ]
+     }
     }
    ]
   },
@@ -1676,6 +2242,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.301"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0038.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -1714,6 +2300,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987308"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.231"
+      ]
+     }
     }
    ]
   },
@@ -1754,6 +2354,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.301"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0040.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -1792,6 +2412,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987310"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.120"
+      ]
+     }
     }
    ]
   },
@@ -1832,6 +2466,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.169"
+      ]
+     }
+    }
    ]
   },
   {
@@ -1870,6 +2518,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987312"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.345"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -1916,6 +2578,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.394"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0044.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -1954,6 +2636,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987314"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.227"
+      ]
+     }
     }
    ]
   },
@@ -1994,6 +2690,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.325"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0046.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -2032,6 +2748,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987316"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.209"
+      ]
+     }
     }
    ]
   },
@@ -2072,6 +2802,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.473"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0048.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -2110,6 +2860,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987318"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.180"
+      ]
+     }
     }
    ]
   },
@@ -2150,6 +2914,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.395"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0050.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -2189,6 +2973,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.121"
+      ]
+     }
+    }
    ]
   },
   {
@@ -2227,6 +3025,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987321"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.238"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -2273,6 +3085,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.172"
+      ]
+     }
+    }
    ]
   },
   {
@@ -2311,6 +3137,26 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987323"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.354"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0054.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -2351,6 +3197,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.395"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0055.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -2389,6 +3255,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987325"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.094"
+      ]
+     }
     }
    ]
   },
@@ -2429,6 +3309,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.316"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0057.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -2467,6 +3367,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987327"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.344"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -2513,6 +3427,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.380"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0059.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -2551,6 +3485,26 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987329"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.391"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0060.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -2591,6 +3545,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.120"
+      ]
+     }
+    }
    ]
   },
   {
@@ -2629,6 +3597,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987331"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.252"
+      ]
+     }
     }
    ]
   },
@@ -2669,6 +3651,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.279"
+      ]
+     }
+    }
    ]
   },
   {
@@ -2707,6 +3703,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987333"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.462"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -2753,6 +3763,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.216"
+      ]
+     }
+    }
    ]
   },
   {
@@ -2791,6 +3815,26 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987335"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.390"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0066.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -2831,6 +3875,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.189"
+      ]
+     }
+    }
    ]
   },
   {
@@ -2869,6 +3927,26 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987337"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.426"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0068.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -2909,6 +3987,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.075"
+      ]
+     }
+    }
    ]
   },
   {
@@ -2947,6 +4039,26 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987339"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.301"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0070.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -2987,6 +4099,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.231"
+      ]
+     }
+    }
    ]
   },
   {
@@ -3025,6 +4151,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987341"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.183"
+      ]
+     }
     }
    ]
   },
@@ -3065,6 +4205,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.174"
+      ]
+     }
+    }
    ]
   },
   {
@@ -3103,6 +4257,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987343"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.206"
+      ]
+     }
     }
    ]
   },
@@ -3143,6 +4311,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.273"
+      ]
+     }
+    }
    ]
   },
   {
@@ -3182,6 +4364,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.225"
+      ]
+     }
+    }
    ]
   },
   {
@@ -3220,6 +4416,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987346"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.403"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -3266,6 +4476,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.236"
+      ]
+     }
+    }
    ]
   },
   {
@@ -3304,6 +4528,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987348"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.189"
+      ]
+     }
     }
    ]
   },
@@ -3344,6 +4582,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.457"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0080.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -3382,6 +4640,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987350"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.282"
+      ]
+     }
     }
    ]
   },
@@ -3422,6 +4694,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.334"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0082.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -3460,6 +4752,26 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987352"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.443"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0083.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -3500,6 +4812,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.385"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0084.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -3538,6 +4870,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987354"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.208"
+      ]
+     }
     }
    ]
   },
@@ -3578,6 +4924,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.412"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0086.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -3616,6 +4982,26 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987356"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.460"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0087.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -3656,6 +5042,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.362"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0088.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -3694,6 +5100,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987358"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.236"
+      ]
+     }
     }
    ]
   },
@@ -3734,6 +5154,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.223"
+      ]
+     }
+    }
    ]
   },
   {
@@ -3772,6 +5206,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987360"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.282"
+      ]
+     }
     }
    ]
   },
@@ -3812,6 +5260,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.461"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0092.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -3850,6 +5318,26 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987362"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.335"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0093.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -3890,6 +5378,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.304"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0094.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -3928,6 +5436,26 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987364"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.380"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0095.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -3968,6 +5496,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.320"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0096.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -4006,6 +5554,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987366"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.099"
+      ]
+     }
     }
    ]
   },
@@ -4046,6 +5608,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.449"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0098.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -4084,6 +5666,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987368"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.285"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -4130,6 +5726,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.442"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0100.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -4168,6 +5784,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987370"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.127"
+      ]
+     }
     }
    ]
   },
@@ -4208,6 +5838,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.339"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0102.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -4246,6 +5896,26 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987372"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.429"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0103.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -4286,6 +5956,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.336"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0104.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -4324,6 +6014,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987374"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.220"
+      ]
+     }
     }
    ]
   },
@@ -4364,6 +6068,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.230"
+      ]
+     }
+    }
    ]
   },
   {
@@ -4402,6 +6120,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987376"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.200"
+      ]
+     }
     }
    ]
   },
@@ -4442,6 +6174,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.214"
+      ]
+     }
+    }
    ]
   },
   {
@@ -4480,6 +6226,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987378"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.110"
+      ]
+     }
     }
    ]
   },
@@ -4520,6 +6280,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.327"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0110.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -4559,6 +6339,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.159"
+      ]
+     }
+    }
    ]
   },
   {
@@ -4597,6 +6391,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987381"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.924"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -4643,6 +6451,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.147"
+      ]
+     }
+    }
    ]
   },
   {
@@ -4681,6 +6503,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987383"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.265"
+      ]
+     }
     }
    ]
   },
@@ -4721,6 +6557,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.463"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0115.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -4759,6 +6615,26 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987385"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.358"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0116.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -4799,6 +6675,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.132"
+      ]
+     }
+    }
    ]
   },
   {
@@ -4837,6 +6727,26 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987387"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.324"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0118.json",
+     "type": "AnnotationPage"
     }
    ]
   },
@@ -4877,6 +6787,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.237"
+      ]
+     }
+    }
    ]
   },
   {
@@ -4915,6 +6839,26 @@
        "target": "https://www.e-rara.ch/i3f/v20/987268/canvas/987389"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.354"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-447-6/0120.json",
+     "type": "AnnotationPage"
     }
    ]
   }

@@ -108,7 +108,7 @@
    },
    "value": {
     "none": [
-     "HORAE YOLO12l (Training A): 25 Funde; HORAE YOLO12l (A, feinjustiert auf B): 24 Funde; SegmOnto Capricciosa X (YOLO): 26 Funde; Britannica Illustration Detector Seg v2 (RF-DETR Seg small): 5 Funde"
+     "HORAE YOLO12l (Training A): 25 Funde; HORAE YOLO12l (A, feinjustiert auf B): 24 Funde; SegmOnto Capricciosa X (YOLO): 26 Funde; Britannica Illustration Detector Seg v2 (RF-DETR Seg small): 5 Funde; Historical Illustration Detector (MobileNetV2, Seitenklassifikator): 5 Seiten ab p 0.3"
     ]
    }
   },
@@ -210,6 +210,20 @@
      ]
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.981"
+      ]
+     }
+    }
+   ],
    "annotations": [
     {
      "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-280-19/0001.json",
@@ -253,6 +267,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/308164/canvas/308167"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.892"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -299,6 +327,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.134"
+      ]
+     }
+    }
    ]
   },
   {
@@ -337,6 +379,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/308164/canvas/308169"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.407"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -383,6 +439,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.196"
+      ]
+     }
+    }
    ]
   },
   {
@@ -421,6 +491,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/308164/canvas/308171"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.210"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -467,6 +551,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.252"
+      ]
+     }
+    }
    ]
   },
   {
@@ -505,6 +603,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/308164/canvas/308174"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.935"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -551,6 +663,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.071"
+      ]
+     }
+    }
    ]
   },
   {
@@ -589,6 +715,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/308164/canvas/308176"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.077"
+      ]
+     }
     }
    ]
   },
@@ -629,6 +769,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.082"
+      ]
+     }
+    }
    ]
   },
   {
@@ -667,6 +821,26 @@
        "target": "https://www.e-rara.ch/i3f/v20/308164/canvas/308179"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.333"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-18-280-19/0012.json",
+     "type": "AnnotationPage"
     }
    ]
   }

@@ -108,7 +108,7 @@
    },
    "value": {
     "none": [
-     "HORAE YOLO12l (Training A): 2 Funde; HORAE YOLO12l (A, feinjustiert auf B): 1 Funde; SegmOnto Capricciosa X (YOLO): 19 Funde; Britannica Illustration Detector Seg v2 (RF-DETR Seg small): 6 Funde"
+     "HORAE YOLO12l (Training A): 2 Funde; HORAE YOLO12l (A, feinjustiert auf B): 1 Funde; SegmOnto Capricciosa X (YOLO): 19 Funde; Britannica Illustration Detector Seg v2 (RF-DETR Seg small): 6 Funde; Historical Illustration Detector (MobileNetV2, Seitenklassifikator): 1 Seiten ab p 0.3"
     ]
    }
   },
@@ -210,6 +210,20 @@
      ]
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.208"
+      ]
+     }
+    }
+   ],
    "annotations": [
     {
      "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-Ms-S-148-28-Dr-1b/0001.json",
@@ -253,6 +267,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512728"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.839"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -300,6 +328,20 @@
      ]
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.185"
+      ]
+     }
+    }
+   ],
    "annotations": [
     {
      "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-Ms-S-148-28-Dr-1b/0003.json",
@@ -344,6 +386,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.255"
+      ]
+     }
+    }
    ]
   },
   {
@@ -383,6 +439,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.085"
+      ]
+     }
+    }
    ]
   },
   {
@@ -421,6 +491,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512732"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.235"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -468,6 +552,20 @@
      ]
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.065"
+      ]
+     }
+    }
+   ],
    "annotations": [
     {
      "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-Ms-S-148-28-Dr-1b/0007.json",
@@ -511,6 +609,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/3512724/canvas/3512734"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.113"
+      ]
+     }
     }
    ],
    "annotations": [

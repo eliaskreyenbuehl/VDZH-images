@@ -108,7 +108,7 @@
    },
    "value": {
     "none": [
-     "HORAE YOLO12l (Training A): 2 Funde; SegmOnto Capricciosa X (YOLO): 13 Funde; Britannica Illustration Detector Seg v2 (RF-DETR Seg small): 3 Funde"
+     "HORAE YOLO12l (Training A): 2 Funde; SegmOnto Capricciosa X (YOLO): 13 Funde; Britannica Illustration Detector Seg v2 (RF-DETR Seg small): 3 Funde; Historical Illustration Detector (MobileNetV2, Seitenklassifikator): 1 Seiten ab p 0.3"
     ]
    }
   },
@@ -208,6 +208,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/11136666/canvas/11136667"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.847"
+      ]
+     }
     }
    ],
    "annotations": [

@@ -108,7 +108,7 @@
    },
    "value": {
     "none": [
-     "HORAE YOLO12l (Training A): 7 Funde; HORAE YOLO12l (A, feinjustiert auf B): 1 Funde; SegmOnto Capricciosa X (YOLO): 19 Funde; Britannica Illustration Detector Seg v2 (RF-DETR Seg small): 5 Funde"
+     "HORAE YOLO12l (Training A): 7 Funde; HORAE YOLO12l (A, feinjustiert auf B): 1 Funde; SegmOnto Capricciosa X (YOLO): 19 Funde; Britannica Illustration Detector Seg v2 (RF-DETR Seg small): 5 Funde; Historical Illustration Detector (MobileNetV2, Seitenklassifikator): 5 Seiten ab p 0.3"
     ]
    }
   },
@@ -210,6 +210,20 @@
      ]
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.856"
+      ]
+     }
+    }
+   ],
    "annotations": [
     {
      "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-PA-650/0001.json",
@@ -254,6 +268,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.070"
+      ]
+     }
+    }
    ]
   },
   {
@@ -292,6 +320,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/1587269/canvas/1587274"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.965"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -339,6 +381,20 @@
      ]
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.786"
+      ]
+     }
+    }
+   ],
    "annotations": [
     {
      "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-PA-650/0004.json",
@@ -383,6 +439,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.205"
+      ]
+     }
+    }
    ]
   },
   {
@@ -421,6 +491,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/1587269/canvas/1587277"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.267"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -468,6 +552,20 @@
      ]
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.228"
+      ]
+     }
+    }
+   ],
    "annotations": [
     {
      "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-PA-650/0007.json",
@@ -512,6 +610,26 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.344"
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://eliaskreyenbuehl.github.io/VDZH-images/annotations/p-PA-650/0008.json",
+     "type": "AnnotationPage"
+    }
    ]
   },
   {
@@ -550,6 +668,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/1587269/canvas/1587281"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.165"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -596,6 +728,20 @@
       }
      ]
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.221"
+      ]
+     }
+    }
    ]
   },
   {
@@ -634,6 +780,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/1587269/canvas/1587283"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.103"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -679,6 +839,20 @@
        "target": "https://www.e-rara.ch/i3f/v20/1587269/canvas/1587284"
       }
      ]
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "de": [
+       "Seitenklassifikator p(illustriert)"
+      ]
+     },
+     "value": {
+      "none": [
+       "0.414"
+      ]
+     }
     }
    ],
    "annotations": [
